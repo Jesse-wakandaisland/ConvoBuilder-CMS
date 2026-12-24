@@ -1,105 +1,55 @@
-# Functional Source License, Version 1.1, ALv2 Future License
+```
+# DESIGNATED LICENSE &amp; ATTRIBUTION — ConvoBuilder-CMS
 
-## Abbreviation
+* **Repository:** https://github.com/aevov/ConvoBuilder-CMS
+* **Copyright:** © 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation
+* **ORCID:** [0009-0002-9146-2587](https://orcid.org/0009-0002-9146-2587)
+* **License:** GNU Affero General Public License, Version 3.0 (AGPL-3.0)
 
-FSL-1.1-ALv2
+---
 
-## Notice
+## 1. Repository `LICENSE` Header &amp; Terms
 
-Copyright 2025 WPWakanda, LLC
+This software and its associated source code are licensed under the **GNU Affero General Public License, Version 3.0 (AGPL-3.0)**, as published by the Free Software Foundation.
 
-## Terms and Conditions
+### Network Interaction Requirement (AGPL-3.0 Section 13)
+If you modify this Program, your modified version must prominently offer all users interacting with it remotely through a computer network an opportunity to receive the Corresponding Source of your version by providing access to the Corresponding Source from a network server at no charge, through some standard or customary means of facilitating copying of software.
 
-### Licensor ("We")
+### Attribution &amp; Estate Identity
+`ConvoBuilder-CMS` is part of the **Aevov / WPWakanda LLC** estate (`https://github.com/aevov`). Use of the software under AGPL-3.0 does not grant trademark rights in `"Aevov"`, `"WPWakanda"`, or associated estate marks, nor does it grant any license to external proprietary subsystems not included in this repository.
 
-The party offering the Software under these Terms and Conditions.
+&gt; **Note for GitHub License Detection:** When committing the root `LICENSE` file, append the verbatim **GNU Affero General Public License, Version 3 (19 November 2007)** text from `https://www.gnu.org/licenses/agpl-3.0.txt` directly below this section.
 
-### The Software
+---
 
-The "Software" is each version of the software that we make available under
-these Terms and Conditions, as indicated by our inclusion of these Terms and
-Conditions with the Software.
+## 2. Per-File Source Header (`.js`, `.ts`, `.py`, `.rs`, etc.)
 
-### License Grant
+ConvoBuilder-CMS — https://github.com/aevov/ConvoBuilder-CMS
+Copyright (C) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation
+ORCID: 0009-0002-9146-2587
 
-Subject to your compliance with this License Grant and the Patents,
-Redistribution and Trademark clauses below, we hereby grant you the right to
-use, copy, modify, create derivative works, publicly perform, publicly display
-and redistribute the Software for any Permitted Purpose identified below.
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
 
-### Permitted Purpose
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Affero General Public License for more details.
 
-A Permitted Purpose is any purpose other than a Competing Use. A Competing Use
-means making the Software available to others in a commercial product or
-service that:
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
 
-1. substitutes for the Software;
+---
 
-2. substitutes for any other product or service we offer using the Software
-   that exists as of the date we make the Software available; or
+## 3. `README.md` License &amp; Attribution Block
 
-3. offers the same or substantially similar functionality as the Software.
+## License &amp; Attribution
 
-Permitted Purposes specifically include using the Software:
+* **Code &amp; Software (`ConvoBuilder-CMS`):** Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. Any modified version deployed or operated over a network must make its Corresponding Source publicly available under AGPL-3.0.
+* **Author &amp; Rights Holder:** Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation · [ORCID 0009-0002-9146-2587](https://orcid.org/0009-0002-9146-2587)
 
-1. for your internal use and access;
+```
 
-2. for non-commercial education;
-
-3. for non-commercial research; and
-
-4. in connection with professional services that you provide to a licensee
-   using the Software in accordance with these Terms and Conditions.
-
-### Patents
-
-To the extent your use for a Permitted Purpose would necessarily infringe our
-patents, the license grant above includes a license under our patents. If you
-make a claim against any party that the Software infringes or contributes to
-the infringement of any patent, then your patent license to the Software ends
-immediately.
-
-### Redistribution
-
-The Terms and Conditions apply to all copies, modifications and derivatives of
-the Software.
-
-If you redistribute any copies, modifications or derivatives of the Software,
-you must include a copy of or a link to these Terms and Conditions and not
-remove any copyright notices provided in or with the Software.
-
-### Disclaimer
-
-THE SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF FITNESS FOR A PARTICULAR
-PURPOSE, MERCHANTABILITY, TITLE OR NON-INFRINGEMENT.
-
-IN NO EVENT WILL WE HAVE ANY LIABILITY TO YOU ARISING OUT OF OR RELATED TO THE
-SOFTWARE, INCLUDING INDIRECT, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES,
-EVEN IF WE HAVE BEEN INFORMED OF THEIR POSSIBILITY IN ADVANCE.
-
-### Trademarks
-
-Except for displaying the License Details and identifying us as the origin of
-the Software, you have no right under these Terms and Conditions to use our
-trademarks, trade names, service marks or product names.
-
-## Grant of Future License
-
-We hereby irrevocably grant you an additional license to use the Software under
-the Apache License, Version 2.0 that is effective on the second anniversary of
-the date we make the Software available. On or after that date, you may use the
-Software under the Apache License, Version 2.0, in which case the following
-will apply:
-
-Licensed under the Apache License, Version 2.0 (the "License"); you may not use
-this file except in compliance with the License.
-
-You may obtain a copy of the License at
-
-http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software distributed
-under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
-CONDITIONS OF ANY KIND, either express or implied. See the License for the
-specific language governing permissions and limitations under the License.
+---
